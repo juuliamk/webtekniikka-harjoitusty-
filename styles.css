@@ -1,0 +1,63 @@
+h1 {
+    color: darkmagenta;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 40px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+body.a {
+    color: violet;
+    text-align: center;
+    line-height: normal;
+    background-image: url("taustakuvacss.png");
+    font-size: 20px;
+}
+
+body.b {
+    color: blue;
+    background-color: aquamarine;
+    text-align: center;
+    line-height: normal;
+    font-size: 20px;
+    
+}
+
+body.c {
+
+    color: deeppink;
+    font-size: 20px;
+
+}
+
+
+ul,
+ol {
+    font-size: 15px;
+    color: darkmagenta;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    list-style-position: inside;
+    list-style-type: square;
+    
+}
+
+a {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    flex: 1;
+    text-decoration: solid;
+    text-align: center;
+    line-height: 3;
+  
+    
+}
+a:link,
+a:visited,
+a:focus {
+  background: pink;
+  color: darkmagenta;
+}
+
+a:hover {
+  background: purple;
+}
+
